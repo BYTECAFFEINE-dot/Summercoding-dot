@@ -1,0 +1,6 @@
+Ticker,Quantity,Price,Value
+AAPL,2.0,180.0,360.0
+TSLA,3.0,250.0,750.0
+GOOG,3.0,130.0,390.0
+
+Total,,,1500.0
